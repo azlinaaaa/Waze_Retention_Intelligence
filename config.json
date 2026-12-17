@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "low_activity_max": 5,
+  "medium_activity_max": 15,
+  "contact_capacity": 0.25,
+  "validation_fraction": 0.20,
+  "test_fraction": 0.20,
+  "bootstrap_iterations": 300,
+  "campaign": {"contacts": 1000, "value_per_incremental_retention": 50, "cost_per_contact": 2, "downside_uplift": 0.02, "base_uplift": 0.05, "upside_uplift": 0.08, "experiment_baseline_retention": 0.70, "minimum_detectable_lift": 0.05},
+  "source": "user-provided educational Waze CSV; original course dataset, synthetic, no timestamps"
+}

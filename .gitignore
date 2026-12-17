@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/raw/*.csv
+data/waze.db
+models/*.joblib
+data/processed/fact_users.csv
+data/processed/fact_user_snapshot.csv
+data/processed/review_records.csv
+data/processed/scores.csv
+data/processed/explanations.csv
+# Keep row-level outputs private until redistribution rights are confirmed.
+dashboard/index.html
+data/processed/quality_issues.csv
+data/processed/splits.csv
+data/processed/test_ranks.csv
+data/processed/pca_points.csv
+sql/results/q11_priority_unknown.csv
+# Do not publish the complete private ZIP.
+*.zip
