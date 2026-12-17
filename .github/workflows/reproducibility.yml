@@ -1,0 +1,20 @@
+name: Check bundled analysis
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: |
+          if [ -f data/raw/waze_dataset.csv ]; then
+            python -m src.pipeline
+            python -m unittest discover -s tests -p test_pipeline.py -v
+            python -m src.build_dashboard
+          else
+            python -m compileall -q src
+            echo "Raw dataset intentionally excluded; full tests require private source"
+          fi
