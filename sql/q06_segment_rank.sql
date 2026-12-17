@@ -1,0 +1,1 @@
+WITH s AS (SELECT persona,COUNT(churn) n,AVG(churn) rate FROM v_users WHERE quality_status='Eligible' GROUP BY persona HAVING COUNT(churn)>=30) SELECT *,DENSE_RANK() OVER(ORDER BY rate DESC) churn_rank FROM s;

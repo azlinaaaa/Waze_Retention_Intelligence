@@ -1,0 +1,1 @@
+SELECT (SELECT COUNT(*) FROM fact_user_snapshot) source_rows,(SELECT COUNT(*) FROM v_users) joined_rows,(SELECT COUNT(DISTINCT ID) FROM v_users) unique_ids,(SELECT COUNT(*) FROM scores WHERE split='test') test_scores;

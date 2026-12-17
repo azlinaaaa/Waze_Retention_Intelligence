@@ -1,0 +1,1 @@
+WITH ranked AS (SELECT *,NTILE(10) OVER (ORDER BY score DESC, ID) risk_decile FROM scores WHERE split='test') SELECT risk_decile,COUNT(*) users,AVG(score) avg_score,AVG(churn) actual_churn FROM ranked GROUP BY risk_decile;

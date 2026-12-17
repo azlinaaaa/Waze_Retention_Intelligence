@@ -1,0 +1,1 @@
+SELECT device,engagement,COUNT(*) users,SUM(CASE WHEN churn IS NULL THEN 1 ELSE 0 END) unknown,1.0*SUM(CASE WHEN churn IS NULL THEN 1 ELSE 0 END)/COUNT(*) missing_rate FROM v_users GROUP BY device,engagement;

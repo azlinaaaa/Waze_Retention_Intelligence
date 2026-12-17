@@ -1,0 +1,1 @@
+WITH r AS (SELECT ID,rank,churn,SUM(churn) OVER(ORDER BY rank ROWS UNBOUNDED PRECEDING) captured,SUM(churn) OVER() total_churn FROM scores WHERE split='test') SELECT rank,captured,1.0*captured/total_churn recall FROM r WHERE rank%100=0 OR rank=(SELECT MAX(rank) FROM r);

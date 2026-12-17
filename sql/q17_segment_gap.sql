@@ -1,0 +1,1 @@
+WITH s AS (SELECT persona,AVG(churn) rate,COUNT(churn) n FROM v_users WHERE quality_status='Eligible' GROUP BY persona), b AS (SELECT AVG(churn) overall FROM v_users WHERE quality_status='Eligible') SELECT persona,n,rate,rate-overall gap_to_eligible_average FROM s CROSS JOIN b ORDER BY gap_to_eligible_average DESC;

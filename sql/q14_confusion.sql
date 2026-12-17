@@ -1,0 +1,1 @@
+SELECT SUM(CASE WHEN churn=1 AND flag=1 THEN 1 ELSE 0 END) tp,SUM(CASE WHEN churn=0 AND flag=1 THEN 1 ELSE 0 END) fp,SUM(CASE WHEN churn=1 AND flag=0 THEN 1 ELSE 0 END) fn,SUM(CASE WHEN churn=0 AND flag=0 THEN 1 ELSE 0 END) tn FROM scores WHERE split='test';
