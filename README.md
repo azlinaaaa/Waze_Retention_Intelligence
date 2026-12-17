@@ -11,7 +11,6 @@
 3. **[Stakeholder presentation](report/Retention_Stakeholder_Presentation.pptx)** — eight slides, editable PowerPoint charts and speaker notes.
 4. **[Excel analytics workbook](report/Retention_Analytics.xlsx)** — device selector, native chart, data quality sheet, model metrics and an editable scenario calculator.
 5. **[Technical workflow](docs/TECHNICAL_GUIDE.md)** — reproducible setup, notebooks, SQL, model and BI import instructions.
-6. **[Interview walkthrough](docs/INTERVIEW_GUIDE.md)** — explain your decisions, show evidence, and practise technical questions.
 
 ![Observed churn by engagement](assets/engagement.png)
 
