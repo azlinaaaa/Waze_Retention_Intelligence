@@ -1,0 +1,35 @@
+// Paste one expression at a time as a new measure on fact_user_snapshot.
+
+Users = DISTINCTCOUNT(fact_user_snapshot[ID])
+
+Known Outcomes = COUNT(fact_user_snapshot[churn])
+
+Churned Users = COALESCE(SUM(fact_user_snapshot[churn]), 0)
+
+Retained Users = [Known Outcomes] - [Churned Users]
+
+Unknown Outcomes = [Users] - [Known Outcomes]
+
+Observed Churn Rate = DIVIDE([Churned Users], [Known Outcomes])
+
+Observed Retention Rate = DIVIDE([Retained Users], [Known Outcomes])
+
+Review Users = CALCULATE([Users], KEEPFILTERS(dim_quality[quality_status] = "Review"))
+
+Eligible Users = CALCULATE([Users], KEEPFILTERS(dim_quality[quality_status] = "Eligible"))
+
+Review Rate = DIVIDE([Review Users], [Users])
+
+Outcome Coverage = DIVIDE([Known Outcomes], [Users])
+
+Churn Share by Engagement =
+    DIVIDE([Churned Users], CALCULATE([Churned Users], REMOVEFILTERS(dim_engagement)))
+
+Low vs High Observed Churn Ratio =
+    VAR LowRate = CALCULATE([Observed Churn Rate], REMOVEFILTERS(dim_engagement), dim_engagement[engagement]="Low")
+    VAR HighRate = CALCULATE([Observed Churn Rate], REMOVEFILTERS(dim_engagement), dim_engagement[engagement]="High")
+    RETURN DIVIDE(LowRate, HighRate)
+
+Mean Active Days = AVERAGE(fact_user_snapshot[activity_days])
+
+Mean Driving Distance Km = AVERAGE(fact_user_snapshot[driven_km_drives])
