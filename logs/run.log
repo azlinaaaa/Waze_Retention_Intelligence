@@ -1,0 +1,6 @@
+2026-12-16 17:28:56,670 INFO Starting pipeline; source waze_dataset.csv quick=False
+2026-12-16 17:28:56,757 INFO Quality: 14999 rows, 1034 distinct review rows
+2026-12-16 17:28:57,006 INFO Completed descriptive and statistical analysis
+2026-12-16 17:29:29,909 INFO Model winner Logistic regression; held-out AP 0.3535
+2026-12-16 17:29:31,096 INFO Segmentation complete
+2026-12-16 17:29:31,890 INFO Complete: 34 output tables

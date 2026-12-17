@@ -1,0 +1,24 @@
+test_audit_counts (test_pipeline.PipelineTests.test_audit_counts) ... ok
+test_capacity (test_pipeline.PipelineTests.test_capacity) ... ok
+test_conflicting_id_rejected (test_pipeline.PipelineTests.test_conflicting_id_rejected) ... ok
+test_confusion (test_pipeline.PipelineTests.test_confusion) ... ok
+test_db_integrity (test_pipeline.PipelineTests.test_db_integrity) ... ok
+test_denominators (test_pipeline.PipelineTests.test_denominators) ... ok
+test_labels (test_pipeline.PipelineTests.test_labels) ... ok
+test_manifest (test_pipeline.PipelineTests.test_manifest) ... ok
+test_no_id_or_label_features (test_pipeline.PipelineTests.test_no_id_or_label_features) ... ok
+test_no_infinite_ratios (test_pipeline.PipelineTests.test_no_infinite_ratios) ... ok
+test_partition (test_pipeline.PipelineTests.test_partition) ... ok
+test_quality_policy (test_pipeline.PipelineTests.test_quality_policy) ... ok
+test_schema (test_pipeline.PipelineTests.test_schema) ... ok
+test_scores_holdout_only (test_pipeline.PipelineTests.test_scores_holdout_only) ... ok
+test_source_hash (test_pipeline.PipelineTests.test_source_hash) ... ok
+test_sql_outputs (test_pipeline.PipelineTests.test_sql_outputs) ... ok
+test_unique_ids (test_pipeline.PipelineTests.test_unique_ids) ... ok
+test_unknown_label_rejected (test_pipeline.PipelineTests.test_unknown_label_rejected) ... ok
+test_wilson (test_pipeline.PipelineTests.test_wilson) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.322s
+
+OK

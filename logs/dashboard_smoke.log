@@ -1,0 +1,1 @@
+PASS: JavaScript VM smoke test, 6 page renders, overview/filter counts, capacity calculations, export invocation, campaign scenarios. No real browser/layout assertion.

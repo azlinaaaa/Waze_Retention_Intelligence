@@ -1,0 +1,5 @@
+overview [[14999],[14299],[2536],[700],[11763],[0.17735505979439123],[0.8226449402056087]] campaign [[-1000],[500],[2000]]
+Android filter [[5327],[5074],[891],[253],[4183],[0.17560110366574694],[0.824398896334253]]
+zero uplift [[-2000]]
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: /workspace/scratch/34b4a7d95cf3/Waze_Retention_Intelligence_Pro/report/Retention_Analytics.xlsx.inspect.ndjson
