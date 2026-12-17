@@ -1,0 +1,207 @@
+[
+  {
+    "file": "data/processed/ablation.csv",
+    "sha256": "9430e2ffbfcb31f2e81c6fc0757857d60d719dd21c67018aed111c8c1a420937",
+    "bytes": 252
+  },
+  {
+    "file": "data/processed/adjusted_odds.csv",
+    "sha256": "c08b0d5de71f71d44bf94bbf0be132227c03d16d8d2566e8040aab038d4c6979",
+    "bytes": 674
+  },
+  {
+    "file": "data/processed/band_sensitivity.csv",
+    "sha256": "0be640b6d458ff71c0a305068f7348c6deca0136bcba16f3a9b157ca013dabee",
+    "bytes": 1205
+  },
+  {
+    "file": "data/processed/calibration.csv",
+    "sha256": "9bf967bbf8c214708fafbb1957feb7da9427a07ad4419665b41a36f00bce35cf",
+    "bytes": 423
+  },
+  {
+    "file": "data/processed/campaign_scenarios.csv",
+    "sha256": "cff99dc7c530220f45ebef603672dcf5db131988ca9d98697298c5ef5eadf393",
+    "bytes": 192
+  },
+  {
+    "file": "data/processed/capacity_test.csv",
+    "sha256": "8d46e9962223cefdc23152d1c8e6b583797df8d078841872aba9c31d57727b68",
+    "bytes": 648
+  },
+  {
+    "file": "data/processed/cluster_profiles.csv",
+    "sha256": "f27355986cde22f63202015b63564ee12413a1b8d79e2b0dbc69e51f9ab2b839",
+    "bytes": 530
+  },
+  {
+    "file": "data/processed/cluster_selection.csv",
+    "sha256": "c4487f385d83e9e47bb44b09a1136afdd0070127726aeb94b131b5b96e992a32",
+    "bytes": 232
+  },
+  {
+    "file": "data/processed/comparison.csv",
+    "sha256": "11064f316b9446dd99a6a9584b8d7f6bd0617dd8aea5628645d9ad2f478bbd91",
+    "bytes": 813
+  },
+  {
+    "file": "data/processed/correlation.csv",
+    "sha256": "1846bc0f5aa2d6b750958b7c0e95aa9fcf3e214baef6e6444e3552211248dbc4",
+    "bytes": 2294
+  },
+  {
+    "file": "data/processed/device.csv",
+    "sha256": "e1b914fce6e79016d9c9cdd23572e1fa305ff31324606bc11761c9a8fd4aa965",
+    "bytes": 331
+  },
+  {
+    "file": "data/processed/device_engagement.csv",
+    "sha256": "eac5257079507dd82514d50ab2ce76014b01d02fcd73bb6bcaf9a3b311320dd1",
+    "bytes": 851
+  },
+  {
+    "file": "data/processed/dim_device.csv",
+    "sha256": "576ef279ce0ce93541609a06a8946432851e3440ee751306d76cf99c22344ade",
+    "bytes": 37
+  },
+  {
+    "file": "data/processed/dim_engagement.csv",
+    "sha256": "cc38b0ca1254080e916ec65fa71eda79b498881b00bc976d881baf1528f5e6a8",
+    "bytes": 48
+  },
+  {
+    "file": "data/processed/dim_quality.csv",
+    "sha256": "22fd4f571916f95a0a9a0e4025dcd72571f6293ded9cdd916d7c49923bda7d06",
+    "bytes": 54
+  },
+  {
+    "file": "data/processed/dim_segment.csv",
+    "sha256": "aa35a6ffe0d3d23ac54861185c3a7310d8e585d7b6772c23812ba847ac5c97c3",
+    "bytes": 95
+  },
+  {
+    "file": "data/processed/dim_tenure.csv",
+    "sha256": "91d926090dd87772f64f6c71cd8d1617dfeea9066241acb8d5568a2bfe639b5b",
+    "bytes": 56
+  },
+  {
+    "file": "data/processed/distribution.csv",
+    "sha256": "fe35807acf67bdb0dcef6688047392e291a906a3c67f7e4161707d37156535a1",
+    "bytes": 1111
+  },
+  {
+    "file": "data/processed/engagement.csv",
+    "sha256": "bff863c345f7fbda1b962d015fed229417962b2a30da3172a910e84f73882744",
+    "bytes": 446
+  },
+  {
+    "file": "data/processed/explanations.csv",
+    "sha256": "4078a4e5adc74b926f8bfa5046c7c6052dcdef7b93dd90dc49df9919866aae81",
+    "bytes": 92724
+  },
+  {
+    "file": "data/processed/fact_user_snapshot.csv",
+    "sha256": "d270916206387dca119a1cdc3a48bda8359c00011f912cb4a0e6f1c050049123",
+    "bytes": 1286901
+  },
+  {
+    "file": "data/processed/fact_users.csv",
+    "sha256": "8d0e6dc21943cc697c0fb575ac06c5fd0224a1030a3aac12d50a072598538143",
+    "bytes": 2350424
+  },
+  {
+    "file": "data/processed/hypotheses.csv",
+    "sha256": "d78b5e064bce1006eecd4bde3e57fa10fa88a0334f5b266ad81e70b53b319399",
+    "bytes": 1187
+  },
+  {
+    "file": "data/processed/importance.csv",
+    "sha256": "d441dc105168b34cefe11519d9b40b55be0b0ef8545df554466760fbd5fd7d74",
+    "bytes": 927
+  },
+  {
+    "file": "data/processed/missingness.csv",
+    "sha256": "cdd2e697568b88bdfdc736b569faafabb063781cb48e488be5d07372ae789103",
+    "bytes": 812
+  },
+  {
+    "file": "data/processed/pca_points.csv",
+    "sha256": "2a70db33c873df8558c52441464d09f758059af9f29e7e34a0d86bd5a0c7e855",
+    "bytes": 125535
+  },
+  {
+    "file": "data/processed/pr_curve.csv",
+    "sha256": "206ebe7fba2c366d70f7969bddbbde9655cf3967813e0480cd91751fe77ba8f1",
+    "bytes": 101164
+  },
+  {
+    "file": "data/processed/quality_issues.csv",
+    "sha256": "c0a5e11187704b5b3a8a3e83ba7e235cd14b994ddc67161a210d2b3ed81a52e7",
+    "bytes": 100998
+  },
+  {
+    "file": "data/processed/quality_rules.csv",
+    "sha256": "06da4e558ea43b08f18bd71e448dcfb65c350c434f786a68285a61d7de31c4f5",
+    "bytes": 931
+  },
+  {
+    "file": "data/processed/quality_sensitivity.csv",
+    "sha256": "bb5298dfaa59f9e573123149958b0be1c9645653c18aafd626337bc920286e5d",
+    "bytes": 891
+  },
+  {
+    "file": "data/processed/quality_status.csv",
+    "sha256": "7555755311fc6aba06316886d743f5316c7ea4b3a2a3ad5eb708cf87cb7766a4",
+    "bytes": 338
+  },
+  {
+    "file": "data/processed/review_records.csv",
+    "sha256": "d84c11293fed925df419e949f4267ef5519228c9e4fa75e1e8682a460c8ec13a",
+    "bytes": 158744
+  },
+  {
+    "file": "data/processed/roc_curve.csv",
+    "sha256": "54ba4b6801b7e6c9a464635249a998a3c2c2e4ed504ad46366b716c46e2a24a8",
+    "bytes": 25447
+  },
+  {
+    "file": "data/processed/scores.csv",
+    "sha256": "aa7472a6dabedc93fc7868f099c53476ce6215d40fe8528d0efe16b2081b0e44",
+    "bytes": 222422
+  },
+  {
+    "file": "data/processed/splits.csv",
+    "sha256": "508b688dfd2b48d101e76a30c622f143bd186cb79cd22657e40a0b57ce6a19e0",
+    "bytes": 183854
+  },
+  {
+    "file": "data/processed/subgroups_test.csv",
+    "sha256": "06e84e75284d1c8d8e648e17a87ab0d827a516928c46422e9c28c29836647fa8",
+    "bytes": 1629
+  },
+  {
+    "file": "data/processed/summary.json",
+    "sha256": "f85200e6c22c4a87a3b2f2420f5de53168d2c562f41509517f7961a7df3c0bdd",
+    "bytes": 3903
+  },
+  {
+    "file": "data/processed/tenure.csv",
+    "sha256": "96127aa9ae60ca2d5e840ef424944e6fb109f8638ecfce7ca2c254e162aed08b",
+    "bytes": 457
+  },
+  {
+    "file": "data/processed/tenure_engagement.csv",
+    "sha256": "a2f109946329a8d28fccc657f8790f87c938ed71a3339cac91e5ac991bddb5eb",
+    "bytes": 1223
+  },
+  {
+    "file": "data/processed/test_ranks.csv",
+    "sha256": "184715b8589d5058798e988eb7e03cc012e102e4de9662fd7a361b0d361b4cde",
+    "bytes": 90001
+  },
+  {
+    "file": "data/processed/threshold_validation.csv",
+    "sha256": "8b7c09914a092b9fa6ec8ab14854f2b8290ba98a7a79b021d5ae4839552594f0",
+    "bytes": 16519
+  }
+]

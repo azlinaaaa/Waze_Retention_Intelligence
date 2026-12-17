@@ -1,0 +1,7 @@
+rule,description,affected_records,policy
+sessions_without_activity,Positive monthly sessions but zero active days,241,Review; preserve observed label counts; exclude from primary model and clusters
+drives_without_driving_days,Positive monthly drives but zero driving days,1017,Review; preserve observed label counts; exclude from primary model and clusters
+lifetime_below_monthly,Estimated lifetime sessions below monthly sessions,19,Review; preserve observed label counts; exclude from primary model and clusters
+driving_exceeds_activity,Driving days exceed active days,0,Review; preserve observed label counts; exclude from primary model and clusters
+invalid_numeric,"Invalid, missing or out-of-range numeric measurement",0,Review; preserve observed label counts; exclude from primary model and clusters
+unknown_device,Unexpected or absent device,0,Review; preserve observed label counts; exclude from primary model and clusters

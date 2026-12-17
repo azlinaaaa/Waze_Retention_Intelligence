@@ -1,0 +1,149 @@
+{
+  "source": {
+    "file": "waze_dataset.csv",
+    "sha256": "958330c5395239d55c4263e6603b60c8c673b28bbfd17ff4477a74c1449d228d",
+    "description": "user-provided educational Waze CSV; original course dataset, synthetic, no timestamps",
+    "date_coverage": "Single snapshot; observation dates unavailable",
+    "raw_rows": 14999,
+    "duplicates_removed": 0
+  },
+  "kpis": {
+    "users": 14999,
+    "known": 14299,
+    "churned": 2536,
+    "retained": 11763,
+    "unknown": 700,
+    "churn_rate": 0.17735505979439123,
+    "retention_rate": 0.8226449402056087,
+    "ci": [
+      0.1711812515010809,
+      0.1837021801187513
+    ],
+    "eligible": 13965,
+    "review": 1034,
+    "eligible_known": 13307
+  },
+  "machine_learning": {
+    "winner": "Logistic regression",
+    "threshold": 0.23,
+    "test": {
+      "n": 2662,
+      "positive": 429,
+      "accuracy": 0.7468069120961683,
+      "precision": 0.3118279569892473,
+      "recall": 0.4731934731934732,
+      "f1": 0.37592592592592594,
+      "roc_auc": 0.7241995204377649,
+      "average_precision": 0.3535383686520157,
+      "brier": 0.12248476443401213,
+      "tn": 1785,
+      "fp": 448,
+      "fn": 226,
+      "tp": 203,
+      "contact_rate": 0.24455296769346357
+    },
+    "baseline": {
+      "n": 2662,
+      "positive": 429,
+      "accuracy": 0.8388429752066116,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.16115702479338842,
+      "brier": 0.13518544535783175,
+      "tn": 2233,
+      "fp": 0,
+      "fn": 429,
+      "tp": 0,
+      "contact_rate": 0.0
+    },
+    "ci": {
+      "roc_auc": [
+        0.6980566722942503,
+        0.749090627589339
+      ],
+      "average_precision": [
+        0.3108226861131892,
+        0.39985584219758846
+      ],
+      "recall": [
+        0.4321538721589432,
+        0.5154360580747812
+      ],
+      "precision": [
+        0.27559334579652106,
+        0.3462411991823756
+      ]
+    },
+    "train_n": 7984,
+    "validation_n": 2661,
+    "test_n": 2662,
+    "validation_contact_rate": 0.2450206689214581,
+    "selected_features": [
+      "sessions",
+      "drives",
+      "total_sessions",
+      "n_days_after_onboarding",
+      "total_navigations_fav1",
+      "total_navigations_fav2",
+      "driven_km_drives",
+      "duration_minutes_drives",
+      "activity_days",
+      "driving_days",
+      "km_per_drive",
+      "minutes_per_drive",
+      "sessions_per_active_day",
+      "lifetime_sessions_per_day",
+      "device"
+    ],
+    "selection": "CV average precision; sigmoid calibration on training only; validation F1 with illustrative contact ceiling; test evaluated after policy frozen"
+  },
+  "segments": {
+    "k": 2,
+    "silhouette": 0.2685125668786918,
+    "seed_stability_ari": 0.9985682583786689,
+    "pca_explained": 0.722889990185624
+  },
+  "experiment": {
+    "baseline_assumed": 0.7,
+    "mde": 0.050000000000000044,
+    "alpha": 0.05,
+    "power": 0.8,
+    "n_per_arm": 1251,
+    "n_with_10pct_loss_per_arm": 1390
+  },
+  "config": {
+    "seed": 42,
+    "low_activity_max": 5,
+    "medium_activity_max": 15,
+    "contact_capacity": 0.25,
+    "validation_fraction": 0.2,
+    "test_fraction": 0.2,
+    "bootstrap_iterations": 300,
+    "campaign": {
+      "contacts": 1000,
+      "value_per_incremental_retention": 50,
+      "cost_per_contact": 2,
+      "downside_uplift": 0.02,
+      "base_uplift": 0.05,
+      "upside_uplift": 0.08,
+      "experiment_baseline_retention": 0.7,
+      "minimum_detectable_lift": 0.05
+    },
+    "source": "user-provided educational Waze CSV; original course dataset, synthetic, no timestamps"
+  },
+  "run": {
+    "utc": "2026-12-16T09:29:31.280140+00:00",
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "matplotlib": "3.10.8"
+    },
+    "quick": false
+  }
+}

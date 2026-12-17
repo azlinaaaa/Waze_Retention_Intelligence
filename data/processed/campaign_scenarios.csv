@@ -1,0 +1,4 @@
+scenario,contacts,incremental_uplift,retained,value,cost,net_benefit
+Downside,1000,0.02,20.0,1000.0,2000,-1000.0
+Base,1000,0.05,50.0,2500.0,2000,500.0
+Upside,1000,0.08,80.0,4000.0,2000,2000.0

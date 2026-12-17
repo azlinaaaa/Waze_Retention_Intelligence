@@ -1,0 +1,7 @@
+model,cv_ap,cv_sd,validation_ap,parameters
+Logistic regression,0.3699798649332263,0.01792525167456494,0.36261081756002034,"{'clf__C': 0.03, 'clf__class_weight': None}"
+Histogram gradient boosting,0.36009833963570276,0.016213369201918723,0.35938716332492715,"{'clf__l2_regularization': 1.0, 'clf__learning_rate': 0.05, 'clf__max_leaf_nodes': 7}"
+Random forest,0.35903657878459166,0.02032938127475937,0.36305687751837484,"{'clf__max_depth': 6, 'clf__min_samples_leaf': 40}"
+Decision tree,0.3266447785505643,0.01725294114113295,0.33282436090722767,"{'clf__class_weight': 'balanced', 'clf__max_depth': 6, 'clf__min_samples_leaf': 80}"
+Activity-only logistic,0.31434656526065174,0.01317770016910235,0.3189352143292396,{'clf__C': 0.1}
+Prevalence baseline,0.1610721387061894,0.0002435379077287578,0.16084178880120256,{}
