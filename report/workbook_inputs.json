@@ -1,0 +1,474 @@
+{
+  "summary": {
+    "source": {
+      "file": "waze_dataset.csv",
+      "sha256": "958330c5395239d55c4263e6603b60c8c673b28bbfd17ff4477a74c1449d228d",
+      "description": "user-provided educational Waze CSV; original course dataset, synthetic, no timestamps",
+      "date_coverage": "Single snapshot; observation dates unavailable",
+      "raw_rows": 14999,
+      "duplicates_removed": 0
+    },
+    "kpis": {
+      "users": 14999,
+      "known": 14299,
+      "churned": 2536,
+      "retained": 11763,
+      "unknown": 700,
+      "churn_rate": 0.17735505979439123,
+      "retention_rate": 0.8226449402056087,
+      "ci": [
+        0.1711812515010809,
+        0.1837021801187513
+      ],
+      "eligible": 13965,
+      "review": 1034,
+      "eligible_known": 13307
+    },
+    "machine_learning": {
+      "winner": "Logistic regression",
+      "threshold": 0.23,
+      "test": {
+        "n": 2662,
+        "positive": 429,
+        "accuracy": 0.7468069120961683,
+        "precision": 0.3118279569892473,
+        "recall": 0.4731934731934732,
+        "f1": 0.37592592592592594,
+        "roc_auc": 0.7241995204377649,
+        "average_precision": 0.3535383686520157,
+        "brier": 0.12248476443401213,
+        "tn": 1785,
+        "fp": 448,
+        "fn": 226,
+        "tp": 203,
+        "contact_rate": 0.24455296769346357
+      },
+      "baseline": {
+        "n": 2662,
+        "positive": 429,
+        "accuracy": 0.8388429752066116,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.16115702479338842,
+        "brier": 0.13518544535783175,
+        "tn": 2233,
+        "fp": 0,
+        "fn": 429,
+        "tp": 0,
+        "contact_rate": 0.0
+      },
+      "ci": {
+        "roc_auc": [
+          0.6980566722942503,
+          0.749090627589339
+        ],
+        "average_precision": [
+          0.3108226861131892,
+          0.39985584219758846
+        ],
+        "recall": [
+          0.4321538721589432,
+          0.5154360580747812
+        ],
+        "precision": [
+          0.27559334579652106,
+          0.3462411991823756
+        ]
+      },
+      "train_n": 7984,
+      "validation_n": 2661,
+      "test_n": 2662,
+      "validation_contact_rate": 0.2450206689214581,
+      "selected_features": [
+        "sessions",
+        "drives",
+        "total_sessions",
+        "n_days_after_onboarding",
+        "total_navigations_fav1",
+        "total_navigations_fav2",
+        "driven_km_drives",
+        "duration_minutes_drives",
+        "activity_days",
+        "driving_days",
+        "km_per_drive",
+        "minutes_per_drive",
+        "sessions_per_active_day",
+        "lifetime_sessions_per_day",
+        "device"
+      ],
+      "selection": "CV average precision; sigmoid calibration on training only; validation F1 with illustrative contact ceiling; test evaluated after policy frozen"
+    },
+    "segments": {
+      "k": 2,
+      "silhouette": 0.2685125668786918,
+      "seed_stability_ari": 0.9985682583786689,
+      "pca_explained": 0.722889990185624
+    },
+    "experiment": {
+      "baseline_assumed": 0.7,
+      "mde": 0.050000000000000044,
+      "alpha": 0.05,
+      "power": 0.8,
+      "n_per_arm": 1251,
+      "n_with_10pct_loss_per_arm": 1390
+    },
+    "config": {
+      "seed": 42,
+      "low_activity_max": 5,
+      "medium_activity_max": 15,
+      "contact_capacity": 0.25,
+      "validation_fraction": 0.2,
+      "test_fraction": 0.2,
+      "bootstrap_iterations": 300,
+      "campaign": {
+        "contacts": 1000,
+        "value_per_incremental_retention": 50,
+        "cost_per_contact": 2,
+        "downside_uplift": 0.02,
+        "base_uplift": 0.05,
+        "upside_uplift": 0.08,
+        "experiment_baseline_retention": 0.7,
+        "minimum_detectable_lift": 0.05
+      },
+      "source": "user-provided educational Waze CSV; original course dataset, synthetic, no timestamps"
+    },
+    "run": {
+      "utc": "2026-12-16T09:29:31.280140+00:00",
+      "python": "3.12.16",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "scikit-learn": "1.8.0",
+        "joblib": "1.5.3",
+        "matplotlib": "3.10.8"
+      },
+      "quick": false
+    }
+  },
+  "aggregate": [
+    {
+      "device": "Android",
+      "engagement": "High",
+      "users": 2727,
+      "known": 2604,
+      "churned": 208.0,
+      "unknown": 123,
+      "retained": 2396.0
+    },
+    {
+      "device": "Android",
+      "engagement": "Low",
+      "users": 933,
+      "known": 885,
+      "churned": 322.0,
+      "unknown": 48,
+      "retained": 563.0
+    },
+    {
+      "device": "Android",
+      "engagement": "Medium",
+      "users": 1667,
+      "known": 1585,
+      "churned": 361.0,
+      "unknown": 82,
+      "retained": 1224.0
+    },
+    {
+      "device": "iPhone",
+      "engagement": "High",
+      "users": 4854,
+      "known": 4638,
+      "churned": 357.0,
+      "unknown": 216,
+      "retained": 4281.0
+    },
+    {
+      "device": "iPhone",
+      "engagement": "Low",
+      "users": 1752,
+      "known": 1678,
+      "churned": 651.0,
+      "unknown": 74,
+      "retained": 1027.0
+    },
+    {
+      "device": "iPhone",
+      "engagement": "Medium",
+      "users": 3066,
+      "known": 2909,
+      "churned": 637.0,
+      "unknown": 157,
+      "retained": 2272.0
+    }
+  ],
+  "comparison": [
+    {
+      "model": "Logistic regression",
+      "cv_ap": 0.3699798649,
+      "cv_sd": 0.0179252517,
+      "validation_ap": 0.3626108176,
+      "parameters": "{'clf__C': 0.03, 'clf__class_weight': None}"
+    },
+    {
+      "model": "Histogram gradient boosting",
+      "cv_ap": 0.3600983396,
+      "cv_sd": 0.0162133692,
+      "validation_ap": 0.3593871633,
+      "parameters": "{'clf__l2_regularization': 1.0, 'clf__learning_rate': 0.05, 'clf__max_leaf_nodes': 7}"
+    },
+    {
+      "model": "Random forest",
+      "cv_ap": 0.3590365788,
+      "cv_sd": 0.0203293813,
+      "validation_ap": 0.3630568775,
+      "parameters": "{'clf__max_depth': 6, 'clf__min_samples_leaf': 40}"
+    },
+    {
+      "model": "Decision tree",
+      "cv_ap": 0.3266447786,
+      "cv_sd": 0.0172529411,
+      "validation_ap": 0.3328243609,
+      "parameters": "{'clf__class_weight': 'balanced', 'clf__max_depth': 6, 'clf__min_samples_leaf': 80}"
+    },
+    {
+      "model": "Activity-only logistic",
+      "cv_ap": 0.3143465653,
+      "cv_sd": 0.0131777002,
+      "validation_ap": 0.3189352143,
+      "parameters": "{'clf__C': 0.1}"
+    },
+    {
+      "model": "Prevalence baseline",
+      "cv_ap": 0.1610721387,
+      "cv_sd": 0.0002435379,
+      "validation_ap": 0.1608417888,
+      "parameters": "{}"
+    }
+  ],
+  "quality_rules": [
+    {
+      "rule": "sessions_without_activity",
+      "description": "Positive monthly sessions but zero active days",
+      "affected_records": 241,
+      "policy": "Review; preserve observed label counts; exclude from primary model and clusters"
+    },
+    {
+      "rule": "drives_without_driving_days",
+      "description": "Positive monthly drives but zero driving days",
+      "affected_records": 1017,
+      "policy": "Review; preserve observed label counts; exclude from primary model and clusters"
+    },
+    {
+      "rule": "lifetime_below_monthly",
+      "description": "Estimated lifetime sessions below monthly sessions",
+      "affected_records": 19,
+      "policy": "Review; preserve observed label counts; exclude from primary model and clusters"
+    },
+    {
+      "rule": "driving_exceeds_activity",
+      "description": "Driving days exceed active days",
+      "affected_records": 0,
+      "policy": "Review; preserve observed label counts; exclude from primary model and clusters"
+    },
+    {
+      "rule": "invalid_numeric",
+      "description": "Invalid, missing or out-of-range numeric measurement",
+      "affected_records": 0,
+      "policy": "Review; preserve observed label counts; exclude from primary model and clusters"
+    },
+    {
+      "rule": "unknown_device",
+      "description": "Unexpected or absent device",
+      "affected_records": 0,
+      "policy": "Review; preserve observed label counts; exclude from primary model and clusters"
+    }
+  ],
+  "cluster_profiles": [
+    {
+      "persona": "Segment 1: active regulars",
+      "users": 7095,
+      "known": 6777,
+      "churned": 500,
+      "avg_sessions": 81.9134601832,
+      "avg_activity": 23.6573643411,
+      "unknown": 318,
+      "churn_rate": 0.0737789582,
+      "ci_low": 0.0677937379,
+      "ci_high": 0.0802471012,
+      "driving_days": 19.1940803383,
+      "driven_km_drives": 4026.8549714015,
+      "duration_minutes_drives": 1840.7168021838
+    },
+    {
+      "persona": "Segment 2: low activity",
+      "users": 6870,
+      "known": 6530,
+      "churned": 1643,
+      "avg_sessions": 79.9949053857,
+      "avg_activity": 9.1628820961,
+      "unknown": 340,
+      "churn_rate": 0.2516079632,
+      "ci_low": 0.241231175,
+      "ci_high": 0.2622768271,
+      "driving_days": 6.7372634643,
+      "driven_km_drives": 4059.4067223362,
+      "duration_minutes_drives": 1885.358807483
+    }
+  ],
+  "capacity_test": [
+    {
+      "capacity": 0.05,
+      "contacts": 133,
+      "true_churn": 63,
+      "precision": 0.4736842105,
+      "recall": 0.1468531469,
+      "lift": 2.9392712551
+    },
+    {
+      "capacity": 0.1,
+      "contacts": 266,
+      "true_churn": 113,
+      "precision": 0.4248120301,
+      "recall": 0.2634032634,
+      "lift": 2.6360131097
+    },
+    {
+      "capacity": 0.15,
+      "contacts": 399,
+      "true_churn": 146,
+      "precision": 0.365914787,
+      "recall": 0.3403263403,
+      "lift": 2.2705481653
+    },
+    {
+      "capacity": 0.2,
+      "contacts": 532,
+      "true_churn": 181,
+      "precision": 0.3402255639,
+      "recall": 0.4219114219,
+      "lift": 2.1111432427
+    },
+    {
+      "capacity": 0.25,
+      "contacts": 665,
+      "true_churn": 207,
+      "precision": 0.3112781955,
+      "recall": 0.4825174825,
+      "lift": 1.9315211105
+    },
+    {
+      "capacity": 0.3,
+      "contacts": 798,
+      "true_churn": 234,
+      "precision": 0.2932330827,
+      "recall": 0.5454545455,
+      "lift": 1.8195488722
+    },
+    {
+      "capacity": 0.4,
+      "contacts": 1064,
+      "true_churn": 282,
+      "precision": 0.265037594,
+      "recall": 0.6573426573,
+      "lift": 1.6445922499
+    },
+    {
+      "capacity": 0.5,
+      "contacts": 1331,
+      "true_churn": 333,
+      "precision": 0.2501878287,
+      "recall": 0.7762237762,
+      "lift": 1.5524475524
+    },
+    {
+      "capacity": 1.0,
+      "contacts": 2662,
+      "true_churn": 429,
+      "precision": 0.1611570248,
+      "recall": 1.0,
+      "lift": 1.0
+    }
+  ],
+  "campaign_scenarios": [
+    {
+      "scenario": "Downside",
+      "contacts": 1000,
+      "incremental_uplift": 0.02,
+      "retained": 20.0,
+      "value": 1000.0,
+      "cost": 2000,
+      "net_benefit": -1000.0
+    },
+    {
+      "scenario": "Base",
+      "contacts": 1000,
+      "incremental_uplift": 0.05,
+      "retained": 50.0,
+      "value": 2500.0,
+      "cost": 2000,
+      "net_benefit": 500.0
+    },
+    {
+      "scenario": "Upside",
+      "contacts": 1000,
+      "incremental_uplift": 0.08,
+      "retained": 80.0,
+      "value": 4000.0,
+      "cost": 2000,
+      "net_benefit": 2000.0
+    }
+  ],
+  "adjusted_odds": [
+    {
+      "contrast": "Intercept",
+      "odds_ratio": 0.1386544562,
+      "ci_low": 0.1220676353,
+      "ci_high": 0.1574951311,
+      "p_value": 6.559374044e-203,
+      "converged": true
+    },
+    {
+      "contrast": "Low vs high activity",
+      "odds_ratio": 7.4014048378,
+      "ci_low": 6.4623477864,
+      "ci_high": 8.4769182012,
+      "p_value": 7.461609733e-184,
+      "converged": true
+    },
+    {
+      "contrast": "Medium vs high activity",
+      "odds_ratio": 3.4545599664,
+      "ci_low": 3.0870174119,
+      "ci_high": 3.8658624068,
+      "p_value": 1.787598929e-103,
+      "converged": true
+    },
+    {
+      "contrast": "Android vs iPhone",
+      "odds_ratio": 1.020908599,
+      "ci_low": 0.9221417993,
+      "ci_high": 1.1302539026,
+      "p_value": 0.6901804132,
+      "converged": true
+    },
+    {
+      "contrast": "Per additional tenure year",
+      "odds_ratio": 0.8643648413,
+      "ci_low": 0.8488715747,
+      "ci_high": 0.8801408848,
+      "p_value": 3.351946638e-56,
+      "converged": true
+    },
+    {
+      "contrast": "Per 100 sessions",
+      "odds_ratio": 1.1633190243,
+      "ci_low": 1.0994083933,
+      "ci_high": 1.2309448977,
+      "p_value": 1.543e-07,
+      "converged": true
+    }
+  ]
+}
